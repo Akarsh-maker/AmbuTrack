@@ -1,8 +1,6 @@
 # AmbuTrack
 
-**GitHub deployment:** See [GITHUB_PAGES.md](GITHUB_PAGES.md). Enable **Settings → Pages → Source: GitHub Actions**, then run the included workflow. Expected URL after deployment: https://akarsh-maker.github.io/AmbuTrack/
 
-A student-friendly ambulance dispatch and tracking web project with a real **A* (A-star) pathfinding implementation**. Written in HTML, CSS and JavaScript. The frontend runs without a framework. The supplied Firebase project configuration is installed. Google sign-in protects the dashboard and Cloud Firestore stores each user’s workspace. Enable Google sign-in, authorize your website domain and publish the included database rules in Firebase Console. See **FIREBASE_SETUP.md**.
 
 ## Run on Windows
 
